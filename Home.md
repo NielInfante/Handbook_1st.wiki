@@ -7,7 +7,8 @@
 * **Naming Conventions**
 
 ### Containers
-
+* Using Docker
+* Using Singularity
 ### Github
 
 ### Software
