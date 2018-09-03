@@ -1,7 +1,11 @@
 # Doing Bioinformatics at WVU
 ## Best Practices and Recommendations
 
-### Project Management
+### [[Getting Started|Getting Started]]
+
+Help on Picking an operating system and installing basic tools.
+
+### [[Project Management|Project Management]]
 * **Folders** 
 
 * **Naming Conventions**
