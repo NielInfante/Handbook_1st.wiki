@@ -19,7 +19,8 @@ Help on picking an operating system and installing basic tools.
 
 ### Data Management
 ### Version Tracking
-### Pipelines
+### [[Pipelines|Pipelines]]
+A few ways we do things
 ### Documentation
 ### Using the HPC
 
