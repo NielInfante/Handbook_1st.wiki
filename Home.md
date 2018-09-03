@@ -3,7 +3,7 @@
 
 ### [[Getting Started|Getting Started]]
 
-Help on Picking an operating system and installing basic tools.
+Help on picking an operating system and installing basic tools.
 
 ### [[Project Management|Project Management]]
 * **Folders** 
