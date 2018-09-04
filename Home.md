@@ -23,4 +23,9 @@ Help on picking an operating system and installing basic tools.
 A few ways we do things
 ### Documentation
 ### Using the HPC
+### [[Assessing New Tools|New Tools]]
+How to determine if you should adopt a new tool
+### [[Writing About Bioinformatics|Publishing]]
+How to write methods sections
+
 
