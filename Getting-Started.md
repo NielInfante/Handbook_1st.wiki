@@ -26,4 +26,8 @@ Awesome, you're pretty much good to go.
 
 A hugely important tool in Bioinformatics is R. You should install [R](https://www.r-project.org/) and [R Studio](https://www.rstudio.com/).
 
+## Text Editor
 
+You're going to need a text editor, for programming, editing metadata files, and occasionally looking at data files. Please note, WORD IS NOT A TEXT EDITOR. Word processors will add a lot of other things to the file besides the plain text. These extra things will choke any other program that tries to read the file. On Windows, also avoid notepad. You can do much better.
+
+"What's the best text editor?" can bring out some strong opinions. The Emacs vs vi religious wars are legendary. Built into most Linux system are Emacs and vi (or vim), and nano. Nano is the simplest, but does the least. The others can do much more, but are confusing for beginners. It is good to know at least a few vi basics, as it will be on any Linux system you encounter. However, unless you really want to go old school hard core, I would suggest a more modern editor. [Sublime](https://www.sublimetext.com/) and [Atom](https://atom.io) are widely used, amazingly powerful, and available on all platforms.   
