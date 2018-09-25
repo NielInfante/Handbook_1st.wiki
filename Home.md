@@ -17,12 +17,12 @@ Help on picking an operating system and installing basic tools.
 
 ### Software
 
-### Data Management
+### [[Data Management|Data Management]]
 ### Version Tracking
 ### [[Pipelines|Pipelines]]
 A few ways we do things
-### Documentation
-### Using the HPC
+### [[Documentation|Documentation]]
+### [[Using the HPC|HPC]]
 ### [[Assessing New Tools|New Tools]]
 How to determine if you should adopt a new tool
 ### [[Writing About Bioinformatics|Publishing]]
