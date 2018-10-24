@@ -13,7 +13,7 @@ Help on picking an operating system and installing basic tools.
 ### Containers
 * Using Docker
 * Using Singularity
-### Github
+### [[Git and Github|Github]]
 
 ### [[Software|Software]]
 
