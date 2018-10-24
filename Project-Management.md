@@ -4,6 +4,6 @@ Each project should have its own directory. Note I will use directory and folder
 
 For each analysis you do, or each tool you run, there should be an output directory for it which contains all the output from the analysis. It may be useful to further subdivide each of these folders into more subfolders, with different sorts of data.
 
-Also in this top level directory you should have you .git folder. This will be generated when you use [[git|../GitHub]]. Note that all you really want under version control is the README and the src directory. There are no versions for the raw data, and all the derived data should be coming directly from a script.
+Also in this top level directory you should have you .git folder. This will be generated when you use [[git|GitHub]]. Note that all you really want under version control is the README and the src directory. There are no versions for the raw data, and all the derived data should be coming directly from a script.
 
  
