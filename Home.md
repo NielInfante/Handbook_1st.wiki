@@ -15,7 +15,7 @@ Help on picking an operating system and installing basic tools.
 * Using Singularity
 ### Github
 
-### Software
+### [[Software|Software]]
 
 ### [[Data Management|Data Management]]
 ### Version Tracking
