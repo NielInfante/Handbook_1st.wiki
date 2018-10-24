@@ -1,0 +1,1 @@
+Here is where we will talk about software. Mostly installing and versions
